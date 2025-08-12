@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": "f1",
+    "name": "Ravi Kumar",
+    "username":"ravi",
+    "password":"ravi",
+    "location": "Salem",
+    "brand": "AgriGold",
+    "contact": "ravi@farmconnect.com",
+    "image": "/src/assets/male1.jpg"
+  },
+  {
+    "id": "f2",
+    "name": "Lakshmi Devi",
+    "username":"devi",
+    "password":"devi",
+    "location": "Erode",
+    "brand": "CropNest",
+    "contact": "lakshmi@farmconnect.com",
+    "image": "/src/assets/female1.jpg"
+  },
+  {
+    "id": "f3",
+    "name": "Arun Prakash",
+    "username":"arun",
+    "password":"arun",
+    "location": "Nilgiris",
+    "brand": "FreshRoot",
+    "contact": "arun@farmconnect.com",
+    "image": "/src/assets/female2.jpg"
+  },
+  {
+    "id": "f4",
+    "name": "Meena Rani",
+    "username":"rani",
+    "password":"rani",
+    "location": "Trichy",
+    "brand": "AgroNova",
+    "contact": "meena@farmconnect.com",
+    "image": "/src/assets/male2.jpg"
+  },
+  {
+    "id": "f5",
+    "name": "Suresh Babu",
+    "username":"babu",
+    "password":"babu",
+    "location": "Madurai",
+    "brand": "FarmEdge",
+    "contact": "suresh@farmconnect.com",
+    "image": "/src/assets/female3.jpg"
+  },
+  {
+    "id": "f6",
+    "name": "Kavitha Raj",
+    "username":"raj",
+    "password":"raj",
+    "location": "Coimbatore",
+    "brand": "SoilKind",
+    "contact": "kavitha@farmconnect.com",
+    "image": "/src/assets/male4.jpg"
+  }
+]

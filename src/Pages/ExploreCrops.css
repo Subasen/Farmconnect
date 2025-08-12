@@ -1,0 +1,131 @@
+.explore-page {
+  padding: 100px 5% 40px;
+  text-align: center;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 230px;
+}
+
+.clear-button {
+  background-color: #e53935;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-button:hover {
+  background-color: #c62828;
+}
+
+/* Updated styles for the crop grid and cards */
+.crop-grid {
+  display: grid;
+  /* Adjust minmax(200px, 1fr) to change the minimum width of cards on smaller screens */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+  gap: 15px;
+  padding: 15px;
+}
+
+/* Ensure 4 cards per row on larger screens */
+@media (min-width: 992px) {
+  .crop-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.crop-card {
+  background-color: #f7fff7;
+  border-radius: 15px;
+  padding: 10px; /* Reduced padding for smaller cards */
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #ddd;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.crop-card:hover {
+  transform: translateY(-5px); /* Reduced hover lift */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.crop-card img {
+  width: 100%;
+  height: 120px; /* Fixed height for consistent image size */
+  object-fit: cover; /* Ensures image fills the container without distortion */
+  border-radius: 12px;
+  margin-bottom: 8px; /* Reduced margin */
+}
+
+.crop-card h3 {
+  font-size: 16px; /* Smaller font size for title */
+  margin: 8px 0 5px;
+  color: #274e13;
+}
+
+.crop-card p {
+  font-size: 14px; /* Smaller font size for text */
+  margin: 3px 0;
+  color: #333;
+}
+
+.crop-card button {
+  margin-top: auto; /* Pushes the button to the bottom */
+  padding: 6px 10px; /* Reduced button padding */
+  background-color: #aee571;
+  border: none;
+  border-radius: 8px;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  position: relative;
+  font-size: 12px; /* Smaller font size for button text */
+}
+
+.crop-card button:hover {
+  background-color: #93d94c;
+}
+
+/* Tooltip effect */
+.crop-card button::after {
+  content: "View details"; /* Simplified tooltip text */
+  position: absolute;
+  bottom: 110%; /* Adjusted tooltip position */
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 4px 8px; /* Reduced tooltip padding */
+  border-radius: 5px;
+  font-size: 11px; /* Smaller tooltip font size */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  white-space: nowrap;
+}
+
+.crop-card button:hover::after {
+  opacity: 1;
+}
